@@ -8,8 +8,8 @@ Welcome to the BARQR wiki!
 | Danielle Hopfe | dhopfe |
 | Tyler Pollom | tjpollom |
 | Noah Jeans | njeans |
-| Shafayat  | shafayat |
-| Kannan Khosla | kkhosla1 |
+| Shafayat Sadman | shafayat |
+| Kannan Khosla | kannan1 |
 
 ## Meeting Minutes
 
