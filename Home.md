@@ -22,8 +22,8 @@ Welcome to the BARQR wiki!
 
 ### Project Part 2 -- Preparation
 
-[CRC Cards](https://github.com/CMPUT301W23T43/BARQR/wiki/CRC-Cards)
-
+* [CRC Cards](https://github.com/CMPUT301W23T43/BARQR/wiki/CRC-Cards)
+* [Storyboard](https://github.com/CMPUT301W23T43/BARQR/wiki/Storyboard)
 
 ### Project Part 3 -- Half-Way Checkpoint
 
