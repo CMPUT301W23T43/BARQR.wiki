@@ -1,4 +1,4 @@
-### Meeting Notes
+# Meeting Notes
 
 ## February 8,2023
 
