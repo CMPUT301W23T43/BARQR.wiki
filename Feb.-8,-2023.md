@@ -2,7 +2,7 @@
 
 ## February 8,2023
 
-# Attendance 
+### Attendance 
 
 * Danielle Hopfe
 * Anjelica Marianicz
@@ -11,7 +11,7 @@
 * Kannan Khosla
 * Tyler Pollom
 
-# To-Do
+### To-Do
 
 * Finish assigning story points to issues
 * Create CRC cards, Interface Mockup diagram, and Storyboard Sequence diagram
