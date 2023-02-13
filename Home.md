@@ -16,4 +16,17 @@ Welcome to the BARQR wiki!
 
 ## Project Milestones
 
+### Project Part 1
+
+[Team](https://github.com/CMPUT301W23T43/BARQR/blob/main/doc/team.txt)
+
+### Project Part 2 -- Preparation
+
+[CRC Cards](https://github.com/CMPUT301W23T43/BARQR/wiki/CRC-Cards)
+
+
+### Project Part 3 -- Half-Way Checkpoint
+
+### Project Part 4 -- Final Checkpoint
+
 ## Etc.
