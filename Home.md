@@ -12,6 +12,7 @@ Welcome to the BARQR wiki!
 | Kannan Khosla | kannan1 |
 
 ## Meeting Minutes
+[February 8, 2023](https://github.com/CMPUT301W23T43/BARQR/wiki/Feb.-8,-2023)
 [February 11, 2023](https://github.com/CMPUT301W23T43/BARQR/wiki/Feb.-11,-2023)
 
 ## Project Milestones
