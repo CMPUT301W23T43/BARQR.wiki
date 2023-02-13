@@ -24,6 +24,7 @@ Welcome to the BARQR wiki!
 
 * [CRC Cards](https://github.com/CMPUT301W23T43/BARQR/wiki/CRC-Cards)
 * [Storyboard](https://github.com/CMPUT301W23T43/BARQR/wiki/Storyboard)
+* [Interface](https://github.com/CMPUT301W23T43/BARQR/wiki/Interface)
 
 ### Project Part 3 -- Half-Way Checkpoint
 
