@@ -16,6 +16,9 @@ Welcome to the BARQR wiki!
 * [February 11, 2023](https://github.com/CMPUT301W23T43/BARQR/wiki/Feb.-11,-2023)
 * [February 13, 2023](https://github.com/CMPUT301W23T43/BARQR/wiki/Feb.-13,-2023)
 
+## Project Page
+[BARQR](https://github.com/orgs/CMPUT301W23T43/projects/2)
+
 ## Project Milestones
 
 
