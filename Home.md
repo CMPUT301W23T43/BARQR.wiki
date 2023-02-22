@@ -36,9 +36,11 @@ Welcome to the BARQR wiki!
 
 ***
 ### Project Part 3 -- Half-Way Checkpoint
-
+* [UI/XML Documentation](https://github.com/CMPUT301W23T43/BARQR/wiki/UI-&-XML-Documentation)
 ***
 ### Project Part 4 -- Final Checkpoint
 
 
 ## Etc.
+
+* [Tyler's Git Basics](https://github.com/CMPUT301W23T43/BARQR/wiki/Github-Basics-and-Reference)
