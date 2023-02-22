@@ -15,6 +15,7 @@
 
 * Split issues up amongst group members
 * Start rough copy of UML diagram
+* Add completion criteria to the issues
 
 ### Questions / Concerns / Major Points of Discussion
 
