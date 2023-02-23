@@ -20,6 +20,8 @@
 
 **Settings Button :** setting.png
 
+### IDs
+
 | ID | TYPE | VIEW | USE |
 | -- | --- | ----- | --- |
 | newCodeButton | ImageButton | TaskBar | takes user to camera to scan a new code |
@@ -55,4 +57,21 @@
 | playerCodesDisplay | ListView | PlayerAccount | displays player's scanned codes |
 | codeTotal | TextView | PlayerAccount | displays player's total # of scanned codes |
 | pointTotal | TextView | PlayerAccount | displays player's total # of points |
-| | | | |
+| usernameMyAccount | TextView | Account | displays your account name |
+| passwordMyAccount | TextView | Account | displays email attached to account |
+| closeButton | Button | Account | closes display |
+| closeButton | Button | CodeSearch | closes display |
+| codeList | ListView | CodeSearch | list view of codes |
+| closeButton | Button | Leaderboard | closes display |
+| playerSearchButton | Button | Leaderboard | makes listview show board by player |
+| codeSearchButton | Button | Leaderboard | makes listview show board by code |
+| leaderBoardList | ListView | Leaderboard | shows leaderboard as list |
+| usernameField | EditText| NewAccount | holds username value |
+| emailField| EditText | NewAccount | holds email value |
+| submit | Button | NewAccount | submits new account |
+| closeButton | Button | PlayerAccountSearch | closes display |
+| accountNameList | ListView | PlayerAccountSearch | shows players in listview |
+| closeButton | Button | CodeSearch | closes display |
+| codeList | ListView | CodeSearch | shows codes in listview |
+| closeButton | Button | PlayerScans | closes display |
+| accountNameList | ListView | PlayerScans | shows players in listview |
