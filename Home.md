@@ -38,11 +38,11 @@ Welcome to the BARQR wiki!
 
 ***
 ### Project Part 3 -- Half-Way Checkpoint
-* [UI/XML Documentation](https://github.com/CMPUT301W23T43/BARQR/wiki/UI-&-XML-Documentation)
+* [UML Diagram](https://lucid.app/lucidchart/0e417e13-4e58-4d17-a9e9-3970587fb0c7/edit?beaconFlowId=9152632D7EA0EBDD&invitationId=inv_749e0419-822d-47e2-896b-8fd1cbf5ebd9&page=HWEp-vi-RSFO#)
 ***
 ### Project Part 4 -- Final Checkpoint
 
 
 ## Etc.
-
+* [UI/XML Documentation](https://github.com/CMPUT301W23T43/BARQR/wiki/UI-&-XML-Documentation)
 * [Tyler's Git Basics](https://github.com/CMPUT301W23T43/BARQR/wiki/Github-Basics-and-Reference)
