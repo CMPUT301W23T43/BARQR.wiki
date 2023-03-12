@@ -63,6 +63,8 @@
 | closeButton | Button | CodeSearch | closes display |
 | codeList | ListView | CodeSearch | list view of codes |
 | closeButton | Button | Leaderboard | closes display |
+| playerRanking| TextView | LeaderBoard | shows the player's ranking of # of codes |
+| codeRanking| TextView | LeaderBoard | shows the player's ranking of top-scoring code |
 | playerSearchButton | Button | Leaderboard | makes listview show board by player |
 | codeSearchButton | Button | Leaderboard | makes listview show board by code |
 | leaderBoardList | ListView | Leaderboard | shows leaderboard as list |
