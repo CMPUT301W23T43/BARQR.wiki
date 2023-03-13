@@ -39,6 +39,8 @@ Welcome to the BARQR wiki!
 ***
 ### Project Part 3 -- Half-Way Checkpoint
 * [UML Diagram](https://lucid.app/lucidchart/0e417e13-4e58-4d17-a9e9-3970587fb0c7/edit?beaconFlowId=9152632D7EA0EBDD&invitationId=inv_749e0419-822d-47e2-896b-8fd1cbf5ebd9&page=HWEp-vi-RSFO#)
+* [Storyboard (Updated Version)](https://github.com/CMPUT301W23T43/BARQR/wiki/Storyboard-(Updated))
+* [Interface (Updated Version)](https://github.com/CMPUT301W23T43/BARQR/wiki/Interface-(Updated))
 ***
 ### Project Part 4 -- Final Checkpoint
 
