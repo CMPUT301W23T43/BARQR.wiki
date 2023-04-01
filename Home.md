@@ -46,7 +46,7 @@ Welcome to the BARQR wiki!
 * [Interface (Updated Version)](https://github.com/CMPUT301W23T43/BARQR/wiki/Interface-(Updated))
 ***
 ### Project Part 4 -- Final Checkpoint
-* [Storyboard (Final)](https://github.com/CMPUT301W23T43/BARQR/wiki/Storyboard-(Finalized))
+* [Interface (Final)](https://github.com/CMPUT301W23T43/BARQR/wiki/Storyboard-(Finalized))
 
 ## Etc.
 * [UI/XML Documentation](https://github.com/CMPUT301W23T43/BARQR/wiki/UI-&-XML-Documentation)
