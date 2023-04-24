@@ -7,7 +7,6 @@ Welcome to the BARQR wiki!
 | Anjelica Marianicz | anjelica |
 | Danielle Hopfe | dhopfe |
 | Tyler Pollom | tjpollom |
-| Noah Jeans | njeans |
 | Shafayat Sadman | shafayat |
 | Kannan Khosla | kannan1 |
 
